@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.3.2 (Python 3.10.9 on win32)" generated="2025-08-16T12:21:06.647783" rpa="false" schemaversion="5">
+<suite id="s1" name="Table" source="C:\Users\tezgo\PycharmProjects\RobotFramework\TestCases\Table.robot">
+<test id="s1-t1" name="TableValidations" line="9">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-08-16T12:21:07.084831" level="INFO">Opening browser 'chrome' to base url 'https://testautomationpractice.blogspot.com/'.</msg>
+<arg>${url}</arg>
+<arg>${browser}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2025-08-16T12:21:07.084282" elapsed="2.417677"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2025-08-16T12:21:09.502962" elapsed="0.033986"/>
+</kw>
+<kw name="Get Element Count" owner="SeleniumLibrary">
+<msg time="2025-08-16T12:21:09.587129" level="INFO">${rows} = 7</msg>
+<var>${rows}</var>
+<arg>xpath://table[@name='BookTable']//tr</arg>
+<doc>Returns the number of elements matching ``locator``.</doc>
+<status status="PASS" start="2025-08-16T12:21:09.537957" elapsed="0.049172"/>
+</kw>
+<kw name="Get Element Count" owner="SeleniumLibrary">
+<msg time="2025-08-16T12:21:09.619780" level="INFO">${cols} = 4</msg>
+<var>${cols}</var>
+<arg>xpath://table[@name='BookTable']//tbody//tr[1]//th</arg>
+<doc>Returns the number of elements matching ``locator``.</doc>
+<status status="PASS" start="2025-08-16T12:21:09.588131" elapsed="0.031649"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>${rows}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2025-08-16T12:21:09.619780" elapsed="0.000998"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>${cols}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2025-08-16T12:21:09.621778" elapsed="0.000000"/>
+</kw>
+<kw name="Get Text" owner="SeleniumLibrary">
+<msg time="2025-08-16T12:21:09.711112" level="INFO">${data} = Selenium</msg>
+<var>${data}</var>
+<arg>xpath://table[@name='BookTable']//tbody//tr[5]//td[3]</arg>
+<doc>Returns the text value of the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-08-16T12:21:09.622780" elapsed="0.088332"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>${data}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2025-08-16T12:21:09.712107" elapsed="0.000000"/>
+</kw>
+<kw name="Table Column Should Contain" owner="SeleniumLibrary">
+<arg>xpath://table[@name='BookTable']</arg>
+<arg>2</arg>
+<arg>Author</arg>
+<doc>Verifies table column contains text ``expected``.</doc>
+<status status="PASS" start="2025-08-16T12:21:09.712107" elapsed="0.045150"/>
+</kw>
+<kw name="Table Row Should Contain" owner="SeleniumLibrary">
+<arg>xpath://table[@name='BookTable']</arg>
+<arg>4</arg>
+<arg>Learn JS</arg>
+<doc>Verifies that table row contains text ``expected``.</doc>
+<status status="PASS" start="2025-08-16T12:21:09.757257" elapsed="0.042999"/>
+</kw>
+<kw name="Table Cell Should Contain" owner="SeleniumLibrary">
+<msg time="2025-08-16T12:21:09.867557" level="INFO">Table cell contains 'JAVA'.</msg>
+<arg>xpath://table[@name='BookTable']</arg>
+<arg>6</arg>
+<arg>3</arg>
+<arg>JAVA</arg>
+<doc>Verifies table cell contains text ``expected``.</doc>
+<status status="PASS" start="2025-08-16T12:21:09.801253" elapsed="0.066304"/>
+</kw>
+<kw name="Table Header Should Contain" owner="SeleniumLibrary">
+<arg>xpath://table[@name='BookTable']</arg>
+<arg>BookName</arg>
+<doc>Verifies table header contains text ``expected``.</doc>
+<status status="PASS" start="2025-08-16T12:21:09.868556" elapsed="0.034005"/>
+</kw>
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2025-08-16T12:21:09.902561" elapsed="2.188601"/>
+</kw>
+<status status="PASS" start="2025-08-16T12:21:07.068042" elapsed="5.024103"/>
+</test>
+<status status="PASS" start="2025-08-16T12:21:06.650782" elapsed="5.442364"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Table" id="s1" pass="1" fail="0" skip="0">Table</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
